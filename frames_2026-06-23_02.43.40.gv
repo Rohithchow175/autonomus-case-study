@@ -1,0 +1,16 @@
+digraph G {
+"base_footprint" -> "frontrightwheel-v2"[label=" Broadcaster: default_authority\nAverage rate: 66.957\nBuffer length: 4.6\nMost recent transform: 1016.22\nOldest transform: 1011.62\n"];
+"odom" -> "base_footprint"[label=" Broadcaster: default_authority\nAverage rate: 50.218\nBuffer length: 4.58\nMost recent transform: 1016.2\nOldest transform: 1011.62\n"];
+"base_footprint" -> "base_link-v9"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link-v9" -> "Cleaning_Module-v9"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link-v9" -> "Internal_Payload-v3"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link-v9" -> "base_scan-v2"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_link-v9" -> "brush_plate-v4"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"base_footprint" -> "frontleftwheel-v2"[label=" Broadcaster: default_authority\nAverage rate: 66.957\nBuffer length: 4.6\nMost recent transform: 1016.22\nOldest transform: 1011.62\n"];
+"base_footprint" -> "backrightwheel-v2"[label=" Broadcaster: default_authority\nAverage rate: 67.031\nBuffer length: 4.58\nMost recent transform: 1016.2\nOldest transform: 1011.62\n"];
+"base_footprint" -> "backleftwheel-v2"[label=" Broadcaster: default_authority\nAverage rate: 67.031\nBuffer length: 4.58\nMost recent transform: 1016.2\nOldest transform: 1011.62\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1782175420.690027"[ shape=plaintext ] ;
+}->"odom";
+}
